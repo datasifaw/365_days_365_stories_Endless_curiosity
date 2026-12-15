@@ -32,15 +32,6 @@ and develop a consistent learning habit.
 - Build consistency and discipline.
 - Document my learning journey.
 
-## Reading journal
-
-| Day | Date | Title |
-| --- | --- | --- |
-| 001 | 2026-12-08 | A Cup of Coffee and a Little Time Travel |
-
-## Progress
-
-The journey begins here.
 
 ## Philosophy
 
