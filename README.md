@@ -1,4 +1,6 @@
+
 # 365 Days of Learning & Writing
+
 
 > Learn something new. Write something meaningful. Every day.
 
@@ -31,6 +33,7 @@ and develop a consistent learning habit.
 - Practice creative writing.
 - Build consistency and discipline.
 - Document my learning journey.
+
 
 
 ## Philosophy
